@@ -21,6 +21,8 @@ try {
     # Sparse application logos resolve against ExternalLocation, while the
     # package-level StoreLogo also remains in the identity package itself.
     Copy-Item -LiteralPath (Join-Path $projectRoot 'packaging\ModernMenu\Assets') -Destination $publishDirectory -Recurse -Force
+    # Keep the packaged README's relative logo references available as well.
+    Copy-Item -LiteralPath (Join-Path $projectRoot 'assets') -Destination $publishDirectory -Recurse -Force
     if (-not $MakeAppxPath) {
         $sdkBinDirectory = Join-Path ${env:ProgramFiles(x86)} 'Windows Kits\10\bin'
         $MakeAppxPath = Get-ChildItem -LiteralPath $sdkBinDirectory -Directory |

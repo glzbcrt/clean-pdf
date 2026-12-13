@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="184" viewBox="0 0 640 184" role="img" aria-labelledby="title description">
+  <title id="title">Clean PDF</title>
+  <desc id="description">A white document on a teal tile with a golden cleaning sparkle, beside the Clean PDF wordmark.</desc>
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#27cdbf"/>
+      <stop offset="1" stop-color="#005b76"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#e0faf8"/>
+    </linearGradient>
+    <linearGradient id="sparkle" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff3bb"/>
+      <stop offset="1" stop-color="#ffbc3b"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="168" height="168" rx="42" fill="url(#tile)"/>
+  <rect x="9" y="9" width="166" height="166" rx="41" fill="none" stroke="#fff" stroke-opacity=".2"/>
+  <path d="M55 30H102L133 61V140Q133 150 123 150H55Q45 150 45 140V40Q45 30 55 30Z" fill="#003a4b" opacity=".14" transform="translate(0 4)"/>
+  <path d="M55 30H102L133 61V140Q133 150 123 150H55Q45 150 45 140V40Q45 30 55 30Z" fill="url(#paper)"/>
+  <path d="M102 30V55Q102 61 108 61H133Z" fill="#abe9e2"/>
+  <path d="M61 79H113M61 96H102" fill="none" stroke="#108c91" stroke-width="6" stroke-linecap="round"/>
+  <path d="M61 113H87" fill="none" stroke="#75bfbf" stroke-width="6" stroke-linecap="round"/>
+  <path d="M150 65L153 73L161 76L153 79L150 87L147 79L139 76L147 73Z" fill="#c1fff0"/>
+  <path d="M135 98L143 122L166 130L143 138L135 162L127 138L104 130L127 122Z" fill="url(#sparkle)" stroke="#087888" stroke-width="4" stroke-linejoin="round"/>
+  <text x="207" y="120" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="82" font-weight="600" letter-spacing="-3" fill="#172b3a">Clean <tspan font-weight="700" fill="#087f8c">PDF</tspan></text>
+</svg>

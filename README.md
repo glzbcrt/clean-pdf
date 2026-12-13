@@ -1,4 +1,9 @@
-# Clean PDF
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/clean-pdf-logo-dark.png">
+    <img src="assets/clean-pdf-logo.png" alt="Clean PDF" width="480" height="138">
+  </picture>
+</p>
 
 A C# / .NET 10 Windows app that removes PDF highlights and review annotations. It runs locally and saves a separate copy beside the original only when it removes an annotation.
 
