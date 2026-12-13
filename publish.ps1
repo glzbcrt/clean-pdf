@@ -54,6 +54,7 @@ try {
     if ($LASTEXITCODE -ne 0) { throw 'Identity package creation failed.' }
 
     Copy-Item -LiteralPath (Join-Path $projectRoot 'README.md') -Destination $publishDirectory
+    Copy-Item -LiteralPath (Join-Path $projectRoot 'LICENSE') -Destination $publishDirectory
     Copy-Item -LiteralPath (Join-Path $projectRoot 'THIRD-PARTY-NOTICES.md') -Destination $publishDirectory
     $packagingDocsDirectory = Join-Path $publishDirectory 'packaging'
     New-Item -ItemType Directory -Force -Path $packagingDocsDirectory | Out-Null

@@ -4,7 +4,40 @@ on:
   push:
     branches: [main]
     tags: ['v*']
+    # Keep branch/PR filters in sync. Release tags and manual runs still build.
+    paths:
+      - '**/*.cs'
+      - '**/*.csproj'
+      - '**/*.props'
+      - '**/*.targets'
+      - '**/*.sln'
+      - '**/*.manifest'
+      - 'tests/**/*.py'
+      - 'packaging/**/*.py'
+      - 'packaging/**/*.ps1'
+      - 'packaging/**/*.iss'
+      - 'packaging/ModernMenu/AppxManifest.xml'
+      - 'publish.ps1'
+      - 'global.json'
+      - 'NuGet.Config'
+      - '.github/workflows/build-release.yml'
   pull_request:
+    paths:
+      - '**/*.cs'
+      - '**/*.csproj'
+      - '**/*.props'
+      - '**/*.targets'
+      - '**/*.sln'
+      - '**/*.manifest'
+      - 'tests/**/*.py'
+      - 'packaging/**/*.py'
+      - 'packaging/**/*.ps1'
+      - 'packaging/**/*.iss'
+      - 'packaging/ModernMenu/AppxManifest.xml'
+      - 'publish.ps1'
+      - 'global.json'
+      - 'NuGet.Config'
+      - '.github/workflows/build-release.yml'
   workflow_dispatch:
 
 permissions:
