@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\CleanPdf.Core\CleanPdf.Core.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>CleanPdf</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>..\..\packaging\ModernMenu\Assets\CleanPdf.ico</ApplicationIcon>
+    <Version>1.2.1</Version>
+    <Product>Clean PDF</Product>
+    <Description>Remove PDF highlights and annotations from Windows Explorer.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\packaging\ModernMenu\Assets\CleanPdf.ico" LogicalName="CleanPdf.AppIcon.ico" />
+    <Compile Include="..\Shared\SelectionRequestFile.cs" Link="Shared\SelectionRequestFile.cs" />
+  </ItemGroup>
+
+</Project>

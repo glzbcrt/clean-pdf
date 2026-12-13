@@ -1,0 +1,20 @@
+Clean PDF Portable
+
+This package extracts Clean PDF to the folder you choose. It does not require
+administrator rights and does not create shortcuts or an uninstaller.
+
+Requirements: Windows 11 x64 and the .NET 10 Desktop Runtime (x64).
+The runtime is not bundled. Download it from:
+https://dotnet.microsoft.com/download/dotnet/10.0
+
+After extraction, open CleanPdf.exe and choose Add modern Explorer menu if you
+want the PDF right-click command. Menu registration requires Developer Mode
+already enabled, or an identity package signed by a certificate Windows trusts.
+This package does not change Developer Mode or certificate trust.
+
+If you add the Explorer menu, keep this folder in place. Before moving or
+deleting it, open Clean PDF and choose Remove Explorer menus. Close the previous
+version before extracting an update, then add the menu from the updated app.
+
+To remove the portable app, remove its Explorer menus first, close Clean PDF,
+then delete the folder you chose. Your source PDFs are never overwritten.
